@@ -1,0 +1,9 @@
+Document Understanding
+
+1. understand pdf docs
+2. extract information (can be structured)
+3. load pdf from
+    - url
+    - local files
+> load small (under 20 MB) pdf
+> load large (over 20 MB) pdf
